@@ -108,7 +108,9 @@ Database design and normalisation
 Analytical thinking and problem-solving
 
 📌 Conclusion
-This project demonstrates the ability to use SQL to analyse retail and sales data effectively. It highlights key skills in data querying, transformation, and relational analysis, showcasing how structured queries can uncover valuable business insights and support data-driven decision-making.
+This project demonstrates the ability to use SQL to analyse retail and sales data effectively. It highlights key skills
+in data querying, transformation, and relational analysis, showcasing how structured queries can uncover valuable business
+insights and support data-driven decision-making.
 
 
 
